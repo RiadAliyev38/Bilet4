@@ -1,0 +1,12 @@
+﻿@model Bilet4.Models.Position;
+
+
+<div class="card">
+    <div class="card-body">
+        Name: @Model.Name
+        <br>
+        Member count: @Model.Members.Count
+    </div>
+
+    <a asp-action="Index" class="btn btn-google">Cancel</a>
+</div>

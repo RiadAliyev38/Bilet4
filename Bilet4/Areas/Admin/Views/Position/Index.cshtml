@@ -1,0 +1,51 @@
+﻿<!-- Begin Page Content -->
+<div class="container-fluid">
+
+    <!-- Page Heading -->
+    <h1 class="h3 mb-2 text-gray-800">Position</h1>
+    
+
+    <!-- DataTales Example -->
+    <div class="card shadow mb-4">
+        
+        <div class="card-body">
+            <a href="Position/Create" class="btn btn-success">+ Add Position </a>
+            <div class="table-responsive">
+               
+                
+
+                <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
+                    <thead>
+                        <tr>
+                            <th>Id</th>
+                            <th>Name</th>
+                            <th>Acctions</th>
+
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+                        @foreach (var item in Model)
+                        {
+                                <tr>
+                                    <td>@item.Id</td>
+                                    <td>@item.Name</td>
+                                    <td>
+                                        <a href="/Admin/Position/Update/@item.Id"  class=" btn btn-warning ">Update</a>
+                                    <a href="/Admin/Position/Delete/@item.Id" class=" btn btn-danger ">Delete</a>
+                                    <a href="/Admin/Position/Detail/@item.Id" class=" btn btn-info ">Detail</a>
+                                    </td>
+
+                                </tr>
+
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+</div>
+<!-- /.container-fluid -->
+
+<!-- End of Main Content -->

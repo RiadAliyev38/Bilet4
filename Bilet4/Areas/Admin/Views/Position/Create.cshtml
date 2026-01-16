@@ -1,0 +1,16 @@
+﻿@using Bilet4.Areas.Admin.ViewModels.Position
+
+@model CreatePositionVM
+
+
+<form method="post">
+    <div class="form-group">
+        <label asp-for="Name">Name</label>
+        <input asp-for="Name" class="form-control" placeholder="Enter Name">
+        <span asp-validation-for="Name"></span>
+    </div>
+    
+    
+    <button type="submit" class="btn btn-primary" asp-action="Create">Submit</button>
+</form>
+
